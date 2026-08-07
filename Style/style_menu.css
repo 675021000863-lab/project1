@@ -1,0 +1,502 @@
+body{
+    background-color:rgb(253, 255, 253);
+}
+#h0{
+  font-weight:500;
+  margin:0;
+  font-size:170px;
+  color:rgb(16, 58, 8);
+  position:relative;
+  bottom: 40px;
+  
+}
+li{
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:60px;
+  list-style:none;
+  position:relative;
+  left:1900px;
+  top:40px;
+
+}
+.feature-section{
+  font-family: "Mitr", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  background-color:rgba(210, 212, 206, 0.615);
+  position:relative;
+  padding: 90px;
+  left:0px;
+  top:200px;
+  height:1400px;
+  width:1500px;
+}
+#logo1{
+    font-family: "Mitr", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size:90px;
+}
+nav{
+
+}
+nav ul{
+
+  display: flex;
+  list-style:none;
+  gap:70px;
+}
+#img0{
+  width: 200px;
+  height: 200px;
+  
+}
+.hero-section{
+  font-family: "Poetsen One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size:80px;
+  width: 900px;
+  height: 200px;
+  color:rgb(15, 87, 11);
+  padding: 10px;
+  background-color:rgb(250, 249, 246);
+  display:flex;
+  gap:60px;
+  flex-wrap:nowrap;
+
+ 
+}
+#index-link{
+  background-color: white;
+  color: green;
+  font-size: 90px;
+  display: flex;
+}
+#index-link:hover{
+  background-color: white;
+  color: green;
+  font-size: 90px;
+}
+#menu-link{
+  background-color: white;
+  color: green;
+  font-size: 90px;
+  display: flex;
+}
+#menu-link:hover{
+  background-color: white;
+  color: green;
+  font-size: 70px;
+}
+#contact-link{
+  background-color: white;
+  color: green;
+  font-size: 90px;
+  display: flex;
+}
+#contact-link:hover{
+  background-color: white;
+  color: green;
+  font-size: 90px;
+  position:relative;
+  left: 900px;
+  bottom: 340px;
+}
+h1{
+  color: #0d4914;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 200px;
+  font-style: normal;
+  position:relative;
+  bottom: 140px;
+}
+
+h3{
+  color: #313632;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 100px;
+  font-style: normal;
+  position:relative;
+  bottom: 50px;
+}
+h4{
+  color: #14661f;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 100px;
+  font-style: normal;
+  position:relative;
+  bottom: 260px;
+}
+#ban1{
+  color: #0c3311;
+  font-family: "Mitr", sans-serif;
+  font-weight: 300;
+  font-size: 100px;
+  padding: 70px;
+  font-style: normal;
+  position:relative;
+  bottom: 350px;
+}
+p{
+  color: #0c3311;
+  font-family: "Mitr", sans-serif;
+  font-weight: 300;
+  font-size: 100px;
+  font-style: normal;
+  position:relative;
+  bottom: 150px;
+}
+.banner{
+  height: 800px;
+  text-align:center ;
+  padding: 70px;
+  background: #dff3df;
+}
+#img-home{
+  position:relative;
+  bottom: 500px;
+  right: 140px;
+  width: 100px;
+  height: 100px;
+
+}
+#home{
+  color: #25662d;
+  font-family: "Mitr", sans-serif;
+  font-weight: 400;
+  font-size: 70px;
+  position:relative;
+  bottom: 520px;
+  right: 100px;
+  width: 150px;
+  height: 150px;
+
+}
+#home1{
+color: #195021;
+  font-family: "Mitr", sans-serif;
+  font-weight: 400;
+  font-size: 90px;
+  position:relative;
+  bottom: 510px;
+  right: 90px;
+  width: 150px;
+  height: 150px;
+}
+.products{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+  padding: 40px;
+}
+.card{
+  border: 1px solid #ddd;
+  border-radius: 60px;
+  text-align: center;
+  padding: 20px;
+  transition: 3s;
+
+}
+.card:hover{
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+.card img{
+  width: 100%;
+  border-radius: 10px;
+}
+.promption{
+  height: 600px;
+  text-align: center;
+  background: #1c581f;
+  color: white;
+  padding: 20px;
+}
+footer{
+  background: #185E20;
+  color: white;
+  text-align: center;
+  padding: 50px;
+}
+footer a{
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+#contact2-link{
+    background-color: rgb(18, 76, 32);
+  color: rgb(242, 249, 242);
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:80px;
+  position:relative;
+  bottom: 300px;
+   transition: 0.3s;
+}
+#contact3-link{
+    background-color: rgb(18, 76, 32);
+  color: rgb(242, 249, 242);
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:80px;
+  position:relative;
+  bottom: 300px;
+   transition: 0.3s;
+}
+#contact4-link{
+    background-color: rgb(18, 76, 32);
+  color: rgb(242, 249, 242);
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:80px;
+  position:relative;
+  bottom: 300px;
+   transition: 0.3s;
+}
+#contact5-link{
+    background-color: rgb(18, 76, 32);
+  color: rgb(242, 249, 242);
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:80px;
+  position:relative;
+  bottom: 300px;
+   transition: 0.3s;
+}
+
+#contact6-link{
+    background-color: rgb(18, 76, 32);
+  color: rgb(242, 249, 242);
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:80px;
+  position:relative;
+  bottom: 300px;
+   transition: 0.3s;
+}
+#text1,#text2,#text3,#text4,#text5,#text6{
+  font-family: "Mitr", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size:80px;
+}
+#contact7-link{
+    background-color: rgb(18, 76, 32);
+  color: rgb(242, 249, 242);
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:80px;
+  position:relative;
+  bottom: 300px;
+   transition: 0.3s;
+}
+#gift{
+  width: 300px;
+  position:relative;
+  right: 500px;
+  top: 60px;
+}
+#pro1{
+  font-family: "Mitr", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size:90px;
+  position:relative;
+  bottom: 300px;
+}
+#pro2{
+  color: white;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:90px;
+  position:relative;
+  left: 80px;
+  bottom: 360px;
+}
+#pro3{
+    color: rgb(223, 222, 136);
+  font-family: "Mitr", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size:100px;
+  position:relative;
+  left: 130px;
+  bottom: 450px;
+}
+#contact2-link:hover{
+  background-color: white;
+  color: green;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:90px;
+  position:relative;
+  left: 1500px;
+  top:80px;
+}
+.contact-section{
+  background-color:rgba(10, 65, 7, 0.989) ;
+  height:2100px;
+  width: 3000px;
+  position: relative;
+   bottom: 100px;
+}
+#contact3{
+  color: aliceblue;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:90px;
+    position:relative;
+  left: 500px;
+  top:100px;
+}
+#map1{
+  width: 200px;
+  height: 200px;
+  position: relative;
+  top:60px;
+  right: 1600px;
+}
+#home1{
+   color: aliceblue;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 70px;
+  width: 800px;
+  position: relative;
+  bottom: 250px;
+  right: 1300px;
+}
+#call1{
+    width: 200px;
+  height: 200px;
+  position: relative;
+  bottom: 120px;
+  right: 1600px;
+}
+#tal1{
+     color: aliceblue;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 70px;
+  width: 800px;
+  position: relative;
+  bottom: 360px;
+  right: 1300px;
+}
+#gmail1{
+  width: 200px;
+  height: 200px;
+  position: relative;
+  bottom: 250px;
+  right: 1600px;
+}
+#gmail2{
+  color: aliceblue;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 70px;
+  width: 800px;
+  position: relative;
+  bottom: 520px;
+  right: 1300px;
+}
+#contact5{
+  color: aliceblue;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:90px;
+  position: relative;
+  bottom: 1630px;
+  left: 1900px;
+   
+}
+#fb1{
+  width: 200px;
+  height: 200px;
+  position: relative;
+  right: 200px;
+  bottom: 1620px;
+}
+#fb2{
+   color: aliceblue;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 70px;
+  width: 800px;
+  position: relative;
+  left: 50px;
+  bottom: 1930px;
+}
+#ig1{
+  width: 200px;
+  height: 200px;
+  position: relative;
+  right: 200px;
+  bottom: 1820px;
+}
+#ig2{
+  color: aliceblue;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 70px;
+  width: 800px;
+  position: relative;
+  left: 50px;
+  bottom: 2090px;
+}
+.footer-content{
+  background-color: rgb(11, 38, 11);
+  height:500px;
+  width: 2990px;
+  position: relative;
+   bottom: 610px;
+}
+#end2{
+    color: aliceblue;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 80px;
+  position:relative;
+  left: 1000px;
+  top:200px;
+}
+@media(max-width: 768px){
+  nav{
+    flex-direction: column;
+    gap: 15px;
+  }
+  .hero{
+    padding: 40px 20px;
+    text-align:center;
+  }
+  .product-grid{
+    grid-template-columns: 1fr;
+  }
+  .contact-info{
+    grid-template-columns:1fr;
+  }
+  .contact-form{
+    width: 95%;
+    padding: 20px;
+  }
+  footer{
+    flex-direction:column;
+    text-align:center;
+  }
+}

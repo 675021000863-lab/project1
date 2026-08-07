@@ -1,0 +1,576 @@
+body{
+    background-color:rgb(253, 255, 253);
+}
+#h0{
+  font-weight:500;
+  margin:0;
+  font-size:170px;
+  color:rgb(16, 58, 8);
+  position:relative;
+  bottom: 40px;
+  
+}
+li{
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:60px;
+  list-style:none;
+  position:relative;
+  left:1900px;
+  top:40px;
+
+}
+nav ul{
+
+  display: flex;
+  list-style:none;
+  gap:70px;
+}
+.feature-section{
+  font-family: "Mitr", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  background-color:rgba(210, 212, 206, 0.615);
+  position:relative;
+  padding: 90px;
+  left:0px;
+  top:200px;
+  height:1400px;
+  width:1500px;
+}
+#img0{
+  width: 200px;
+  height: 200px;
+  
+}
+.hero-section{
+  font-family: "Poetsen One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size:80px;
+  width: 900px;
+  height: 200px;
+  color:rgb(15, 87, 11);
+  padding: 10px;
+  background-color:rgb(250, 249, 246);
+  display:flex;
+  gap:60px;
+  flex-wrap:nowrap;
+
+ 
+}
+#index-link{
+  background-color: white;
+  color: green;
+  font-size: 90px;
+  display: flex;
+}
+#index-link:hover{
+  background-color: white;
+  color: green;
+  font-size: 60px;
+}
+#menu-link{
+  background-color: white;
+  color: green;
+  font-size: 90px;
+  display: flex;
+}
+#menu-link:hover{
+  background-color: white;
+  color: green;
+  font-size: 70px;
+}
+#contact-link{
+  background-color: white;
+  color: green;
+  font-size: 90px;
+  display: flex;
+}
+#contact-link:hover{
+  background-color: white;
+  color: green;
+  font-size: 90px;
+  position:relative;
+  left: 900px;
+  bottom: 340px;
+}
+#h2{
+  font-family: "Mitr", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size:60px;
+  color:seagreen;
+ 
+
+
+
+}
+#h3{
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:60px;
+  position:relative;
+  bottom: 60px;
+}
+#memu2-link{
+  background-color: rgb(18, 76, 32);
+  color: rgb(242, 249, 242);
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:80px;
+  position:relative;
+  bottom: 100px;
+  right:1900px;
+   transition: 0.3s;
+}
+#tree1{
+  position:relative;
+  left:1590px;
+  bottom:1510px;
+  width:1900px;
+  height:1580px;
+  
+}
+#start{
+  font-family: "Mitr", sans-serif;
+  font-weight: 400;
+  font-size:80px;
+  font-style: normal;
+  color:seagreen;
+  position:relative;
+  right:600px;
+  top:300px;
+}
+#why{
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size:150px;
+  font-style: normal;
+  position:relative;
+  left:800px;
+  top:300px;
+}
+
+.feature-quality{
+  background-color:rgba(210, 212, 206, 0.615);
+  width:1000px;
+  height:1200px;
+   position:relative;
+   top:500px;
+   left: 100px;
+  
+  
+}
+#img1{
+
+  position:relative;
+  top:200px;
+  left: 250px;
+  width: 500px;
+  height: 400px;
+}
+#one0{
+  font-family: "Mitr", sans-serif;
+  font-style: normal;
+  font-width: 600px;
+  font-size:80px;
+  position:relative;
+  right: 1640px;
+  top: 200px;
+}
+#one1{
+  font-width: 20px;
+  font-size:60px;
+  position:relative;
+  right: 1840px;
+  top: 150px;
+  color:seagreen;
+}
+.feature-care{
+  background-color:rgba(210, 212, 206, 0.615);
+    width:1000px;
+  height:1200px;
+   position:relative;
+   bottom: 690px;
+   left: 1300px;
+   
+}
+#img2{
+  position:relative;
+  top:200px;
+  left: 250px;
+  width: 500px;
+  height: 400px;
+}
+#two0{
+    font-family: "Mitr", sans-serif;
+  font-style: normal;
+  font-width: 700px;
+  font-size:90px;
+  position:relative;
+  right: 1570px;
+  top: 180px;
+}
+#two1{
+    font-width: 50px;
+  font-size:60px;
+  color:seagreen;
+  padding: 50px;
+  position:relative;
+  right: 1900px;
+  top: 60px;
+}
+.feature-service{
+ background-color:rgba(210, 212, 206, 0.615);
+  width:1000px;
+  height:1200px;
+   position:relative;
+   bottom: 1890px;
+   left: 2510px;
+}
+#img3{
+ position:relative;
+  top:200px;
+  left: 250px;
+  width: 500px;
+  height: 400px;
+
+}
+#three0{
+  font-family: "Mitr", sans-serif;
+  font-style: normal;
+  font-width: 700px;
+  font-size:90px;
+  position:relative;
+  right: 1680px;
+  top: 190px;
+}
+#three1{
+  font-width: 50px;
+  font-size:60px;
+  color:seagreen;
+  padding: 50px;
+  position:relative;
+  right: 1900px;
+  top: 80px;
+}
+.review-section{
+background-color:rgba(210, 212, 206, 0.615) ;
+font-family: "Mitr", sans-serif;
+font-style: normal;
+font-width: 400px;
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+grid-template-areas: 
+"rev2 rev2"
+"rev1 rev1"
+"rev3 rev3"
+"com1 com2";
+gap:20px;
+position:relative;
+bottom: 1600px;
+height: 1400px;
+width: 3500px;
+margin: 0 auto;
+text-align: center;
+
+}
+#rev1{
+grid-area: rev1;
+color: green;
+position: relative;
+right: 50px;
+bottom: 160px;
+font-size: 90px;
+
+}
+#rev2{
+grid-area: rev2;
+justify-self: center;
+position: relative;
+right: 380px;
+top:80px;
+width: 100px;
+
+}
+#rev3{
+grid-area: rev3;
+font-size: 140px;
+font-weight: bold;
+position: relative;
+right: 100px;
+bottom: 360px;
+}
+.review-card1{
+grid-area: com1;
+background-color: rgb(253, 255, 253);
+width: 1500px;
+height: 700px;
+position: relative;
+left: 50px;
+right: 100px;
+bottom: 360px;
+}
+.review-card2{
+grid-area: com2;
+background-color: rgb(253, 255, 253);
+width: 1800px;
+height: 700px;
+position: relative;
+right: 70px;
+bottom: 360px;
+}
+.review-card1,.review-card2{
+display: grid;
+grid-template-columns: 120px 1fr;
+grid-template-areas: 
+"img star"
+"img text"
+"img name";
+align-items: center;
+gap: 10px;
+ border-radius: 3%;
+
+}
+#jisoo{
+  grid-area: img;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  position: relative;
+  left:40px ;
+  bottom: 330px;
+}
+#jennie{
+  grid-area: img;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  position: relative;
+  left:40px ;
+  bottom: 290px;
+  
+}
+#stat1,#stat2{
+  grid-area: star;
+  width: 600px;
+  position: relative;
+  left: 500px;
+  bottom: 150px;
+ 
+
+}
+#men1{
+  grid-area: text;
+  text-align: left;
+  font-size: 50px;
+  width: 700px;
+  position: relative;
+  left: 600px;
+  bottom: 410px;
+}
+#men2{
+  grid-area: text;
+  text-align: left;
+  font-size: 50px;
+  width: 700px;
+  position: relative;
+  left: 600px;
+  bottom: 410px;
+}
+#name1{
+    grid-area: name;
+  text-align: left;
+  color: green;
+  font-size: 80px;
+  font-weight: 500;
+  position: relative;
+  left: 600px;
+  bottom: 590px;
+}#name2{
+  grid-area: name;
+  text-align: left;
+  color: green;
+  font-size: 80px;
+  font-weight: 500;
+  position: relative;
+  left: 600px;
+  bottom: 520px;
+}
+#garden1{
+    position: relative;
+     bottom: 1600px;
+  height: 3000px;
+  width: 3500px;
+}
+.promotioon-section{
+  background-color: rgba(17, 91, 17, 0.684);
+  height: 1000px;
+  width: 3500px;
+  position: relative;
+   bottom: 4760px;
+}
+#gree2{
+font-family: "Mitr", sans-serif;
+font-style: normal;
+width: 2900px;
+font-weight: 600;
+font-size: 150px;
+color: aliceblue;
+position: relative;
+left: 300px;
+top:200px;
+}
+#gree3{
+  font-family: "Mitr", sans-serif;
+  font-style: normal;
+  font-size: 100px;
+  color: aliceblue;
+  position: relative;
+  left: 800px;
+  top:80px;
+}
+#contact2-link:hover{
+  background-color: white;
+  color: green;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:90px;
+  position:relative;
+  left: 1500px;
+  top:80px;
+}
+.contact-section{
+  background-color:rgba(10, 65, 7, 0.989) ;
+  height:2100px;
+  width: 3500px;
+  position: relative;
+   bottom: 4900px;
+}
+#contact3{
+  color: aliceblue;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:90px;
+    position:relative;
+  left: 500px;
+  top:100px;
+}
+#map1{
+  width: 200px;
+  height: 200px;
+  position: relative;
+  top:60px;
+  right: 1600px;
+}
+#home1{
+   color: aliceblue;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 70px;
+  width: 800px;
+  position: relative;
+  bottom: 250px;
+  right: 1300px;
+}
+#call1{
+    width: 200px;
+  height: 200px;
+  position: relative;
+  bottom: 190px;
+  right: 1600px;
+}
+#tal1{
+     color: aliceblue;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 70px;
+  width: 800px;
+  position: relative;
+  bottom: 450px;
+  right: 1300px;
+}
+#gmail1{
+  width: 200px;
+  height: 200px;
+  position: relative;
+  bottom: 250px;
+  right: 1600px;
+}
+#gmail2{
+  color: aliceblue;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 70px;
+  width: 800px;
+  position: relative;
+  bottom: 520px;
+  right: 1300px;
+}
+#contact5{
+  color: aliceblue;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size:90px;
+  position: relative;
+  bottom: 1800px;
+  left: 1900px;
+   
+}
+#fb1{
+  width: 200px;
+  height: 200px;
+  position: relative;
+  right: 200px;
+  bottom: 1820px;
+}
+#fb2{
+   color: aliceblue;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 70px;
+  width: 800px;
+  position: relative;
+  left: 50px;
+  bottom: 2090px;
+}
+#ig1{
+  width: 200px;
+  height: 200px;
+  position: relative;
+  right: 200px;
+  bottom: 1820px;
+}
+#ig2{
+  color: aliceblue;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 70px;
+  width: 800px;
+  position: relative;
+  left: 50px;
+  bottom: 2090px;
+}
+.footer-content{
+  background-color: rgb(11, 38, 11);
+  height:500px;
+  width: 3500px;
+  position: relative;
+   bottom: 5400px;
+}
+#end2{
+    color: aliceblue;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 80px;
+  position:relative;
+  left: 1500px;
+  top:80px;
+}
